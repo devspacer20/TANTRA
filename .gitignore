@@ -1,0 +1,12 @@
+# mkarchiso build artefacts
+/work/
+/out/
+
+# QEMU test disk / images
+*.img
+*.qcow2
+*.iso
+*.sfs
+
+# Local secrets (never commit installer credentials)
+.tantra-creds

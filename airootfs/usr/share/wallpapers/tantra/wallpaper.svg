@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Tantra OS default wallpaper (source SVG, 1920x1080).
+     A woven loom-band rising into a quiet yantra of concentric circles:
+     "tantra" is traditionally read as the warp/weft of a loom.
+     Set it in KDE: System Settings > Wallpapers > Add Image. -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080" width="1920" height="1080">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0.7" y2="1">
+      <stop offset="0" stop-color="#0b1026"/>
+      <stop offset="0.55" stop-color="#14224a"/>
+      <stop offset="1" stop-color="#2b1b4d"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.68" cy="0.42" r="0.55">
+      <stop offset="0" stop-color="#ffb35c" stop-opacity="0.28"/>
+      <stop offset="0.5" stop-color="#e2603c" stop-opacity="0.10"/>
+      <stop offset="1" stop-color="#e2603c" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="weave" width="96" height="96" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+      <rect width="96" height="96" fill="none"/>
+      <rect x="0" y="0" width="48" height="48" fill="#f4a259" fill-opacity="0.10"/>
+      <rect x="48" y="48" width="48" height="48" fill="#f4a259" fill-opacity="0.10"/>
+      <rect x="48" y="0" width="48" height="48" fill="#7dd0ff" fill-opacity="0.05"/>
+      <rect x="0" y="48" width="48" height="48" fill="#7dd0ff" fill-opacity="0.05"/>
+    </pattern>
+    <linearGradient id="bandFade" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffffff" stop-opacity="0"/>
+      <stop offset="1" stop-color="#ffffff" stop-opacity="0.85"/>
+    </linearGradient>
+    <mask id="bandMask">
+      <rect x="0" y="620" width="1920" height="460" fill="url(#bandFade)"/>
+    </mask>
+  </defs>
+
+  <rect width="1920" height="1080" fill="url(#sky)"/>
+  <rect width="1920" height="1080" fill="url(#glow)"/>
+
+  <!-- Woven band along the bottom -->
+  <rect x="0" y="620" width="1920" height="460" fill="url(#weave)" mask="url(#bandMask)"/>
+  <rect x="0" y="1064" width="1920" height="4" fill="#f4a259" fill-opacity="0.55"/>
+
+  <!-- Yantra: concentric circles with interlaced triangles -->
+  <g transform="translate(1305 455)" fill="none" stroke-linecap="round">
+    <circle r="300" stroke="#f4a259" stroke-opacity="0.16" stroke-width="2"/>
+    <circle r="252" stroke="#f4a259" stroke-opacity="0.22" stroke-width="1.5" stroke-dasharray="3 9"/>
+    <circle r="215" stroke="#ffd9a0" stroke-opacity="0.30" stroke-width="2"/>
+    <polygon points="0,-185 160,93 -160,93" stroke="#ffb35c" stroke-opacity="0.38" stroke-width="2.5"/>
+    <polygon points="0,185 160,-93 -160,-93" stroke="#7dd0ff" stroke-opacity="0.30" stroke-width="2.5"/>
+    <circle r="120" stroke="#ffd9a0" stroke-opacity="0.28" stroke-width="1.5"/>
+    <circle r="34" fill="#ffb35c" fill-opacity="0.75" stroke="none"/>
+    <circle r="34" stroke="#ffe9c9" stroke-opacity="0.5" stroke-width="1.5"/>
+  </g>
+
+  <!-- Sparse stars -->
+  <g fill="#cfe6ff">
+    <circle cx="180" cy="150" r="2.2" opacity="0.7"/>
+    <circle cx="420" cy="90" r="1.6" opacity="0.5"/>
+    <circle cx="700" cy="210" r="2.6" opacity="0.6"/>
+    <circle cx="960" cy="120" r="1.8" opacity="0.5"/>
+    <circle cx="1600" cy="140" r="2.2" opacity="0.65"/>
+    <circle cx="1780" cy="300" r="1.5" opacity="0.45"/>
+    <circle cx="300" cy="330" r="1.7" opacity="0.45"/>
+    <circle cx="860" cy="380" r="1.5" opacity="0.4"/>
+  </g>
+</svg>

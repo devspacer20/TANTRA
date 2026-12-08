@@ -1,0 +1,5 @@
+# Tantra OS live environment ONLY:
+# passwordless sudo for the live user, so the installer can be run from the
+# graphical session. tantra-install copies its own sudoers entry (with a
+# password) into installed systems; this file never ships to a target disk.
+tantra ALL=(ALL) NOPASSWD: ALL

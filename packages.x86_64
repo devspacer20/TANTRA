@@ -1,0 +1,119 @@
+# Tantra OS — packages installed into the live/installer image (x86_64).
+# Maintained by hand. Keep the installer's target package list in sync:
+#   airootfs/usr/share/tantra/packages.target
+
+## Kernel, boot and microcode
+linux
+archiso
+intel-ucode
+amd-ucode
+efibootmgr
+
+## Base system
+base
+base-devel
+sudo
+arch-install-scripts
+
+## Firmware and hardware enablement
+linux-firmware
+sof-firmware
+alsa-firmware
+alsa-utils
+fwupd
+mesa
+vulkan-icd-loader
+vulkan-intel
+vulkan-radeon
+intel-media-driver
+xf86-video-amdgpu
+
+## Filesystems and storage tools
+btrfs-progs
+dosfstools
+e2fsprogs
+exfatprogs
+ntfs-3g
+parted
+gparted
+partitionmanager
+cryptsetup
+lvm2
+mdadm
+xfsprogs
+smartmontools
+nvme-cli
+testdisk
+
+## Networking and connectivity
+networkmanager
+network-manager-applet
+plasma-nm
+bluez
+bluez-utils
+bluedevil
+modemmanager
+usb_modeswitch
+openssh
+curl
+wget
+git
+avahi
+nss-mdns
+
+## Audio (PipeWire)
+pipewire
+pipewire-pulse
+pipewire-alsa
+wireplumber
+pavucontrol
+
+## Desktop environment (KDE Plasma) and display manager
+sddm
+plasma-desktop
+systemsettings
+kinfocenter
+plasma-systemmonitor
+kdeconnect
+xdg-desktop-portal-kde
+power-profiles-daemon
+upower
+
+## Applications
+dolphin
+konsole
+kate
+ark
+gwenview
+okular
+spectacle
+ffmpegthumbs
+firefox
+mpv
+flatpak
+
+## Development tools
+neovim
+vim
+nano
+
+## Printing
+cups
+
+## Fonts (noto-fonts covers Indic scripts incl. Devanagari)
+noto-fonts
+noto-fonts-emoji
+ttf-dejavu
+ttf-liberation
+
+## Utilities and recovery
+reflector
+man-db
+man-pages
+htop
+fastfetch
+plocate
+rsync
+zip
+unzip
+7zip

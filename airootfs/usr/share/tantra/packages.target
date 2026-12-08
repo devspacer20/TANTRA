@@ -1,0 +1,112 @@
+# Tantra OS — packages installed onto the target disk by tantra-install.
+# This is the installed-system subset of packages.x86_64 (the live image
+# additionally carries rescue/installer tools such as gparted, testdisk
+# and arch-install-scripts). Keep the two lists in sync by hand.
+#
+# One package per line; blank lines and #-comments are ignored by the
+# installer.
+
+## Kernel, boot and microcode
+linux
+intel-ucode
+amd-ucode
+efibootmgr
+
+## Base system
+base
+base-devel
+sudo
+
+## Firmware and hardware enablement
+linux-firmware
+sof-firmware
+alsa-firmware
+alsa-utils
+fwupd
+mesa
+vulkan-icd-loader
+vulkan-intel
+vulkan-radeon
+intel-media-driver
+
+## Filesystems
+btrfs-progs
+dosfstools
+e2fsprogs
+exfatprogs
+ntfs-3g
+parted
+xfsprogs
+cryptsetup
+lvm2
+
+## Networking and connectivity
+networkmanager
+network-manager-applet
+plasma-nm
+bluez
+bluez-utils
+bluedevil
+openssh
+curl
+wget
+git
+avahi
+nss-mdns
+
+## Audio (PipeWire)
+pipewire
+pipewire-pulse
+pipewire-alsa
+wireplumber
+pavucontrol
+
+## Desktop environment (KDE Plasma) and display manager
+sddm
+plasma-desktop
+systemsettings
+kinfocenter
+plasma-systemmonitor
+kdeconnect
+xdg-desktop-portal-kde
+power-profiles-daemon
+upower
+
+## Applications
+dolphin
+konsole
+kate
+ark
+gwenview
+okular
+spectacle
+ffmpegthumbs
+firefox
+mpv
+flatpak
+
+## Development tools
+neovim
+vim
+nano
+
+## Printing
+cups
+
+## Fonts
+noto-fonts
+noto-fonts-emoji
+ttf-dejavu
+ttf-liberation
+
+## Utilities
+reflector
+man-db
+man-pages
+htop
+fastfetch
+plocate
+rsync
+zip
+unzip
+7zip
