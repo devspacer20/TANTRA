@@ -1,0 +1,3 @@
+[submodule "TANTRA-OS"]
+	path = TANTRA-OS
+	url = https://github.com/devspacer20/TANTRA-OS.git
