@@ -15,7 +15,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - name: Install check tools
-        run: pacman -Syu --noconfirm --needed shellcheck
+        run: pacman -Syu --noconfirm --needed make shellcheck
       - name: Validate profile and scripts
         run: make check
 
